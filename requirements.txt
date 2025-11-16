@@ -1,0 +1,6 @@
+gymnasium
+pygame
+numpy
+matplotlib
+tqdm
+moviepy
